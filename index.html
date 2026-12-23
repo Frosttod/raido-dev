@@ -186,17 +186,17 @@
         <h2 data-i18n="projects.heading" class="font-display text-6xl sm:text-7xl tracking-[0.1em] text-neutral-100">Projects</h2>
       </div>
 
-      <div class="flex border-b border-neutral-800 mb-12 reveal">
+      <div class="flex overflow-x-auto border-b border-neutral-800 mb-12 reveal">
         <button id="tab-myride" onclick="switchTab('myride')"
                 class="tab-btn active px-6 py-3 text-sm font-medium border-b-2 -mb-px transition-all tracking-wide">
           MyRIDE
         </button>
         <button id="tab-mypet" onclick="switchTab('mypet')"
-                class="tab-btn px-6 py-3 text-sm font-medium border-b-2 -mb-px transition-all tracking-wide">
+                class="tab-btn shrink-0 px-4 sm:px-6 py-3 text-sm font-medium border-b-2 -mb-px transition-all tracking-wide">
           MyPET
         </button>
         <button id="tab-myprop" onclick="switchTab('myprop')"
-                class="tab-btn px-6 py-3 text-sm font-medium border-b-2 -mb-px transition-all tracking-wide">
+                class="tab-btn shrink-0 px-4 sm:px-6 py-3 text-sm font-medium border-b-2 -mb-px transition-all tracking-wide">
           MyProperty
         </button>
       </div>
@@ -206,7 +206,7 @@
         <div class="grid lg:grid-cols-2 gap-12 xl:gap-16 items-start">
 
           <div class="reveal">
-            <div class="flex items-baseline gap-4 mb-5">
+            <div class="flex flex-wrap items-baseline gap-4 mb-5">
               <span class="font-display text-5xl sm:text-6xl tracking-[0.1em] text-neutral-100">MyRIDE</span>
               <span data-i18n="badge.live" class="px-2 py-0.5 text-xs font-medium text-emerald-400 border border-emerald-700/60 rounded-sm tracking-widest">
                 AVAILABLE NOW
@@ -357,7 +357,7 @@
         <div class="grid lg:grid-cols-2 gap-12 xl:gap-16 items-start">
 
           <div class="reveal">
-            <div class="flex items-baseline gap-4 mb-5">
+            <div class="flex flex-wrap items-baseline gap-4 mb-5">
               <span class="font-display text-5xl sm:text-6xl tracking-[0.1em] text-neutral-100">MyPET</span>
               <span data-i18n="badge.wip" class="px-2 py-0.5 text-xs font-medium text-amber-400 border border-amber-700/60 rounded-sm tracking-widest">
                 IN DEVELOPMENT
@@ -466,7 +466,7 @@
         <div class="grid lg:grid-cols-2 gap-12 xl:gap-16 items-start">
 
           <div class="reveal">
-            <div class="flex items-baseline gap-4 mb-5">
+            <div class="flex flex-wrap items-baseline gap-4 mb-5">
               <span class="font-display text-5xl sm:text-6xl tracking-[0.1em] text-neutral-100">MyProperty</span>
               <span data-i18n="badge.wip" class="px-2 py-0.5 text-xs font-medium text-amber-400 border border-amber-700/60 rounded-sm tracking-widest">
                 IN DEVELOPMENT
@@ -477,6 +477,10 @@
               Property documentation for renovations, rentals and purchases: budget, contractors, deadlines, tenants and documents. Encrypted on your device, with backup and recovery. No account. No cloud.
             </p>
 
+            <a href="https://myproperty.raido-dev.pl" target="_blank" rel="noopener noreferrer"
+               class="group inline-flex items-center gap-4 px-5 py-4 mr-3 mb-3 border border-red-700/50 bg-red-950/20 rounded-sm hover:border-red-500 hover:bg-red-900/25 transition-all">
+              <span data-i18n="myprop.demo" class="text-sm font-medium text-red-400 group-hover:text-red-300 transition-colors">Live demo (in Polish)</span>
+            </a>
             <a href="privacy/myproperty.html"
                class="group inline-flex items-center gap-4 px-5 py-4 border border-neutral-700 bg-neutral-900/40 rounded-sm hover:border-neutral-500 transition-all">
               <div class="flex flex-col gap-0.5">
@@ -737,6 +741,7 @@
         'projects.heading': 'Projects',
         'myprop.desc': 'Property documentation for renovations, rentals and purchases: budget, contractors, deadlines, tenants and documents. Encrypted on your device, with backup and recovery. No account. No cloud.',
         'myprop.policy': 'Privacy policy',
+        'myprop.demo': 'Live demo (in Polish)',
         'myprop.feat1.title': 'Encrypted vault',
         'myprop.feat1.desc': 'Local, password or biometric unlock',
         'myprop.feat2.title': 'Budget & purchases',
@@ -814,6 +819,7 @@
         'projects.heading': 'Projekty',
         'myprop.desc': 'Dokumentacja nieruchomości przy remontach, wynajmie i zakupach: kosztorys, wykonawcy, terminy, najemcy i dokumenty. Szyfrowana na urządzeniu, z kopią zapasową i odzyskiwaniem. Bez konta. Bez chmury.',
         'myprop.policy': 'Polityka prywatności',
+        'myprop.demo': 'Zobacz demo',
         'myprop.feat1.title': 'Szyfrowany sejf',
         'myprop.feat1.desc': 'Lokalnie, hasło lub biometria',
         'myprop.feat2.title': 'Kosztorys i zakupy',
@@ -891,6 +897,7 @@
         'projects.heading': 'Projekte',
         'myprop.desc': 'Immobiliendokumentation für Renovierungen, Vermietung und Kauf: Budget, Handwerker, Termine, Mieter und Dokumente. Verschlüsselt auf deinem Gerät, mit Backup und Wiederherstellung. Kein Konto. Keine Cloud.',
         'myprop.policy': 'Datenschutzerklärung',
+        'myprop.demo': 'Live-Demo (auf Polnisch)',
         'myprop.feat1.title': 'Verschlüsselter Tresor',
         'myprop.feat1.desc': 'Lokal, mit Passwort oder Biometrie',
         'myprop.feat2.title': 'Budget & Einkäufe',
@@ -968,6 +975,7 @@
         'projects.heading': 'Projets',
         'myprop.desc': 'Documentation immobilière pour travaux, location et achats : budget, artisans, échéances, locataires et documents. Chiffré sur votre appareil, avec sauvegarde et récupération. Sans compte. Sans cloud.',
         'myprop.policy': 'Politique de confidentialité',
+        'myprop.demo': 'Démo en ligne (en polonais)',
         'myprop.feat1.title': 'Coffre chiffré',
         'myprop.feat1.desc': 'En local, mot de passe ou biométrie',
         'myprop.feat2.title': 'Budget & achats',
@@ -1045,6 +1053,7 @@
         'projects.heading': 'Proyectos',
         'myprop.desc': 'Documentación de inmuebles para reformas, alquileres y compras: presupuesto, contratistas, plazos, inquilinos y documentos. Cifrada en tu dispositivo, con copia de seguridad y recuperación. Sin cuenta. Sin nube.',
         'myprop.policy': 'Política de privacidad',
+        'myprop.demo': 'Demo en línea (en polaco)',
         'myprop.feat1.title': 'Caja fuerte cifrada',
         'myprop.feat1.desc': 'Local, con contraseña o biometría',
         'myprop.feat2.title': 'Presupuesto y compras',

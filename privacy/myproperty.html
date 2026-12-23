@@ -20,7 +20,7 @@
 <main>
   <p class="meta"><a href="../">RAIDO Development</a> · MyProperty</p>
   <h1>Polityka prywatności aplikacji MyProperty</h1>
-  <p class="meta">Ostatnia aktualizacja: [DATA]</p>
+  <p class="meta">Ostatnia aktualizacja: 23 grudnia 2026</p>
 
   <h2>Administrator i kontakt</h2>
   <p>Deweloper aplikacji: RAIDO Development (Przemysław Rolnik), Nad Wierzbakiem 21/8, 60-611 Poznań, Polska.<br />
@@ -33,7 +33,7 @@
   <p>Wszystkie dane, które wprowadzasz (wpisy, kwoty, notatki, kontakty, załączniki, zdjęcia), są zapisywane wyłącznie na Twoim urządzeniu, w zaszyfrowanym sejfie. Aplikacja nie wymaga konta i nie ma serwera, na który dane by trafiały.</p>
 
   <h2>3. Szyfrowanie</h2>
-  <p>Sejf jest szyfrowany kluczem wyprowadzonym z Twojego hasła albo z klucza sprzętowego urządzenia (Android Keystore). Załączniki są szyfrowane tym samym kluczem.</p>
+  <p>Sejf i załączniki są szyfrowane (AES-GCM) losowym kluczem. Dostęp do tego klucza chroni Twoje hasło, klucz sprzętowy urządzenia (Android Keystore) z biometrią albo klucz odzyskiwania.</p>
 
   <h2>4. Czego nie robimy</h2>
   <ul>
@@ -48,26 +48,27 @@
   <h2>6. Uprawnienia</h2>
   <ul>
     <li><strong>Aparat</strong> — zdjęcia do załączników i dokumentacji.</li>
-    <li><strong>Odczyt zdjęć i plików</strong> — dodawanie załączników i wczytywanie kopii zapasowych.</li>
+    <li><strong>Powiadomienia</strong> — przypomnienia o terminach i płatnościach, tworzone na urządzeniu; w treści jest nazwa pozycji.</li>
+    <li><strong>Uruchomienie po restarcie i wybudzanie</strong> — żeby zaplanowane przypomnienia działały po ponownym włączeniu urządzenia.</li>
     <li><strong>Biometria</strong> — opcjonalne odblokowanie sejfu.</li>
     <li><strong>Internet</strong> — otwieranie linków, które sam wskażesz.</li>
-    <li><strong>Zapis do Pobranych</strong> — eksport sejfu lub kopii zapasowej, który sam inicjujesz.</li>
   </ul>
+  <p>Pliki dodajesz systemowym wyborem plików, więc aplikacja nie prosi o dostęp do Twoich zdjęć ani pamięci. Kopię zapasową, którą sam tworzysz, zapisuje do Pobranych.</p>
 
   <h2>7. Kopie zapasowe</h2>
-  <p>Eksport (pliki <code>.myhome</code> i <code>.myprop</code>) tworzysz sam i sam wybierasz, gdzie go zapiszesz lub udostępnisz. Plik jest szyfrowany Twoim hasłem albo kluczem odzyskiwania. Deweloper nie ma dostępu do tych kluczy i nie odzyska danych. <strong>Utrata hasła i klucza odzyskiwania oznacza utratę danych w kopii.</strong></p>
+  <p>Kopię zapasową (plik <code>.myprop</code>) tworzysz sam i sam wybierasz, gdzie go zapiszesz lub udostępnisz. Plik jest szyfrowany i otwiera go Twoje hasło albo klucz odzyskiwania. Aplikacja jest wyłączona z automatycznej kopii Androida i z przenoszenia danych między telefonami. Deweloper nie ma dostępu do Twoich kluczy i nie odzyska danych. <strong>Utrata hasła i klucza odzyskiwania oznacza utratę danych w kopii.</strong></p>
 
   <h2>8. Dane osób trzecich</h2>
   <p>Jeśli wpisujesz dane innych osób (najemców, wykonawców, kontrahentów), działasz jako administrator tych danych. Odpowiadasz za ich zgodność z RODO. Aplikacja ich nie udostępnia.</p>
 
   <h2>9. Twoje prawa</h2>
-  <p>Masz prawo do dostępu do danych, sprostowania, usunięcia i przenoszenia. Dane usuwasz w aplikacji: Ustawienia → Skasuj sejf albo usuń pojedyncze wpisy. Eksport <code>.myprop</code> jest formą przenoszenia danych.</p>
+  <p>Masz prawo do dostępu do danych, sprostowania, usunięcia i przenoszenia. Dane są na Twoim urządzeniu: pojedyncze wpisy usuwasz w aplikacji, cały sejf przyciskiem „Skasuj sejf” na ekranie blokady albo odinstalowując aplikację. Kopie <code>.myprop</code> zapisane w plikach usuwasz osobno. Eksport <code>.myprop</code> jest formą przenoszenia danych.</p>
 
   <h2>10. Podstawa prawna</h2>
   <p>Deweloper nie przetwarza Twoich danych osobowych poza urządzeniem. Dane wprowadzane do aplikacji przetwarzasz w ramach czynności o charakterze osobistym lub domowym (art. 2 ust. 2 lit. c RODO).</p>
 
   <h2>11. Dzieci</h2>
-  <p>Aplikacja nie jest kierowana do dzieci i świadomie nie zbiera ich danych. [DO POTWIERDZENIA: próg wieku]</p>
+  <p>Aplikacja nie jest kierowana do dzieci i świadomie nie zbiera ich danych.</p>
 
   <h2>12. Skarga</h2>
   <p>Masz prawo złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych, ul. Stawki 2, 00-193 Warszawa.</p>
